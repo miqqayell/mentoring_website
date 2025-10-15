@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Books – Armen Ghalumyan</title>
+    <link rel="icon" type="image/x-icon" href="../img/AG_logo.png">
+    <link rel="stylesheet" href="../css/books.css">
+    <script src="../js/books.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+    <nav class="navbar">
+        <div class="logo">Armen Ghalumyan</div>
+        <div class="nav-links">
+            <a href="index.html" id="nav-home">Home</a>
+            <a href="books.html" class="active" id="nav-books">My Books</a>
+            <a href="index.html#contact" id="nav-contact">Contact</a>
+            <button onclick="switchLanguage('en')" class="lang-btn active">EN</button>
+            <button onclick="switchLanguage('hy')" class="lang-btn">AM</button>
+            <button onclick="switchLanguage('ru')" class="lang-btn">RU</button>
+        </div>
+    </nav>
+
+    <section class="intro">
+        <h1 id="books-title">My Books</h1>
+        <p id="books-intro">
+            Each book reflects deep personal insights and years of academic and professional experience.
+            Available for preview, purchase, and download at
+            <a href="https://litres.com/author/armen-galumyan/" target="_blank" id="litres-link">LitRes</a>.
+        </p>
+    </section>
+
+    <section class="book-grid">
+        <div class="book">
+            <img src="../img/Rabota.jpg" alt="Book 1 Cover">
+            <h3>Работа не волк: приручить – что в лес по грибы сходить</h3>
+            <a href="https://litres.com/book/armen-galumyan/rabota-ne-volk-priruchit-chto-v-les-po-griby-shodit-69663568/"
+               target="_blank" class="book-link">View on LitRes</a>
+        </div>
+        <div class="book">
+            <img src="../img/Vera_v_lyubov.jpg" alt="Book 2 Cover">
+            <h3>Вера в любовь вселяет надежду</h3>
+            <a href="https://litres.com/book/armen-galumyan/vera-v-lubov-vselyaet-nadezhdu-67138087/"
+               target="_blank" class="book-link">View on LitRes</a>
+        </div>
+        <div class="book">
+            <img src="../img/Otkrovenie.jpg" alt="Book 3 Cover">
+            <h3>Откровения никому не известного человека</h3>
+            <a href="https://litres.com/book/armen-galumyan/otkroveniya-nikomu-ne-izvestnogo-cheloveka-65717038/"
+               target="_blank" class="book-link">View on LitRes</a>
+        </div>
+    </section>
+
+    <footer id="footer-text">
+        &copy; 2025 Armen Ghalumyan. All rights reserved.
+    </footer>
+</div>
+</body>
+</html>

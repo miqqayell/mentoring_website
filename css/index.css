@@ -1,0 +1,324 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #EAEFF2; /* Apple-like light gray */
+    font-family: 'Helvetica Neue', 'SF Pro Display', 'Arial', sans-serif;
+    font-weight: 500;
+    color: #1c1c1e;
+    line-height: 1.7;
+}
+
+/* Container */
+.container {
+    max-width: 1100px /*none*/;
+    margin: 40px auto;
+    padding: 30px 10px;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2F3E46;
+    padding: 15px 30px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    margin-bottom: 40px;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #F5F5F7;
+    letter-spacing: 0.5px;
+}
+
+/* Navbar links */
+.nav-links {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.nav-links a,
+.nav-links button {
+    font-size: 1rem;
+    padding: 8px 16px;
+    border: none;
+    background: none;
+    color: #F5F5F7;
+    cursor: pointer;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: all 0.25s ease;
+}
+
+.nav-links a:hover,
+.nav-links button:hover {
+    background-color: #3f555a;
+    transform: translateY(-1px);
+}
+
+.nav-links button.active {
+    background-color: #475e63;
+    color: #fff;
+}
+
+/* Intro and Bio */
+.intro {
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.intro h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 15px;
+}
+
+.quote {
+    font-style: italic;
+    margin-bottom: 25px;
+    font-size: 1.15rem;
+    color: #555;
+}
+
+/* Profile Section */
+.profile-section {
+    text-align: center;
+    margin: 60px 0;
+}
+
+.profile-section h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+    color: #222;
+    font-weight: 600;
+}
+
+.profile-images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.profile-images img {
+    width: 260px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.profile-images img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+.profile-bio {
+    max-width: 750px;
+    margin: 40px auto 0;
+    font-size: 1.1rem;
+    color: #444;
+    line-height: 1.8;
+}
+
+/* Call to Action */
+.cta {
+    background-color: #2F3E46;
+    padding: 30px;
+    border-radius: 14px;
+    margin-top: 50px;
+    text-align: center;
+    color: #F5F5F7;
+}
+
+.contacts {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 25px; /* space between icons */
+}
+
+.contacts a img {
+    width: 50px;     /* make all icons same size */
+    height: 50px;
+    object-fit: contain;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    cursor: pointer;
+}
+
+.contacts a img:hover {
+    transform: scale(1.15);
+    filter: drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3));
+}
+
+
+/* Footer */
+footer {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #777;
+    padding: 25px 0;
+    margin-top: 50px;
+    border-top: 1px solid #ddd;
+}
+
+.lang-section {
+    display: none;
+}
+.lang-section.active {
+    display: block;
+}
+
+/* ---------------------------
+   Responsive Design for Index
+---------------------------- */
+
+/* For tablets and smaller laptops */
+@media (max-width: 1024px) {
+    .container {
+        padding: 15px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        padding: 12px 18px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .profile-images img {
+        max-width: 45%;
+    }
+
+    .profile-bio {
+        max-width: 90%;
+        margin: 0 auto;
+    }
+}
+
+/* For mobile screens */
+@media (max-width: 768px) {
+    body {
+        font-size: 0.95rem;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+        gap: 8px;
+    }
+
+    .nav-links a,
+    .nav-links button {
+        width: 100%;
+        text-align: left;
+        padding: 10px 12px;
+    }
+
+    .intro {
+        text-align: center;
+    }
+
+    .intro .quote {
+        font-size: 1rem;
+        margin-bottom: 15px;
+    }
+
+    .intro p {
+        font-size: 0.95rem;
+    }
+
+    .profile-section {
+        text-align: center;
+    }
+
+    .profile-images {
+        flex-direction: column;
+    }
+
+    .profile-images img {
+        max-width: 90%;
+    }
+
+    .profile-bio {
+        font-size: 0.95rem;
+        line-height: 1.5;
+        padding: 0 10px;
+    }
+
+    .cta p {
+        font-size: 0.95rem;
+        line-height: 1.5;
+    }
+
+    .contacts img {
+        width: 32px;
+        height: 32px;
+    }
+}
+
+/* For very small devices (old phones etc.) */
+@media (max-width: 480px) {
+    .intro .quote {
+        font-size: 0.9rem;
+    }
+
+    .intro p,
+    .bio li,
+    .profile-bio,
+    .cta p {
+        font-size: 0.85rem;
+    }
+
+    .profile-images img {
+        max-width: 100%;
+    }
+
+    footer {
+        font-size: 0.75rem;
+        text-align: center;
+    }
+
+    .contacts img {
+        width: 28px;
+        height: 28px;
+    }
+}
+
+
+.bio ul {
+    list-style-type: disc;
+    margin: 15px 0 25px 0;
+    padding-left: 25px;  /* shifted right for cleaner alignment */
+}
+
+.bio-subtitle {
+    font-weight: 600;
+    margin: 15px 0 10px 0;
+    color: #2c3e50;
+}
